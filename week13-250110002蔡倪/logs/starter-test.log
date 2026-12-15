@@ -1,0 +1,113 @@
+test_20_nearest_rank (test_student.MetricTests.test_20_nearest_rank) ... ERROR
+test_reject_bad_failures (test_student.MetricTests.test_reject_bad_failures) ... ERROR
+test_reject_bool (test_student.MetricTests.test_reject_bool) ... ERROR
+test_reject_elapsed (test_student.MetricTests.test_reject_elapsed) ... ERROR
+test_reject_empty (test_student.MetricTests.test_reject_empty) ... ERROR
+test_reject_nan (test_student.MetricTests.test_reject_nan) ... ERROR
+test_reject_negative (test_student.MetricTests.test_reject_negative) ... ERROR
+test_simple (test_student.MetricTests.test_simple) ... ERROR
+test_sort (test_student.MetricTests.test_sort) ... ERROR
+
+======================================================================
+ERROR: test_20_nearest_rank (test_student.MetricTests.test_20_nearest_rank)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File ".\test_student.py", line 7, in test_20_nearest_rank
+    def test_20_nearest_rank(self): self.assertEqual(s.summarize(list(range(1,21)),1,0)['p95_ms'],19)
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\student_metrics.py", line 6, in summarize
+    raise NotImplementedError('TODO A-C: summarize')
+NotImplementedError: TODO A-C: summarize
+
+======================================================================
+ERROR: test_reject_bad_failures (test_student.MetricTests.test_reject_bad_failures)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File ".\test_student.py", line 18, in test_reject_bad_failures
+    with self.assertRaises(ValueError): s.summarize([1],1,-1)
+                                        ^^^^^^^^^^^^^^^^^^^^^
+  File ".\student_metrics.py", line 6, in summarize
+    raise NotImplementedError('TODO A-C: summarize')
+NotImplementedError: TODO A-C: summarize
+
+======================================================================
+ERROR: test_reject_bool (test_student.MetricTests.test_reject_bool)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File ".\test_student.py", line 14, in test_reject_bool
+    with self.assertRaises(ValueError): s.summarize([True],1,0)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\student_metrics.py", line 6, in summarize
+    raise NotImplementedError('TODO A-C: summarize')
+NotImplementedError: TODO A-C: summarize
+
+======================================================================
+ERROR: test_reject_elapsed (test_student.MetricTests.test_reject_elapsed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File ".\test_student.py", line 12, in test_reject_elapsed
+    with self.assertRaises(ValueError): s.summarize([1],0,0)
+                                        ^^^^^^^^^^^^^^^^^^^^
+  File ".\student_metrics.py", line 6, in summarize
+    raise NotImplementedError('TODO A-C: summarize')
+NotImplementedError: TODO A-C: summarize
+
+======================================================================
+ERROR: test_reject_empty (test_student.MetricTests.test_reject_empty)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File ".\test_student.py", line 10, in test_reject_empty
+    with self.assertRaises(ValueError): s.summarize([],1,0)
+                                        ^^^^^^^^^^^^^^^^^^^
+  File ".\student_metrics.py", line 6, in summarize
+    raise NotImplementedError('TODO A-C: summarize')
+NotImplementedError: TODO A-C: summarize
+
+======================================================================
+ERROR: test_reject_nan (test_student.MetricTests.test_reject_nan)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File ".\test_student.py", line 20, in test_reject_nan
+    with self.assertRaises(ValueError): s.summarize([float('nan')],1,0)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\student_metrics.py", line 6, in summarize
+    raise NotImplementedError('TODO A-C: summarize')
+NotImplementedError: TODO A-C: summarize
+
+======================================================================
+ERROR: test_reject_negative (test_student.MetricTests.test_reject_negative)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File ".\test_student.py", line 16, in test_reject_negative
+    with self.assertRaises(ValueError): s.summarize([-1],1,0)
+                                        ^^^^^^^^^^^^^^^^^^^^^
+  File ".\student_metrics.py", line 6, in summarize
+    raise NotImplementedError('TODO A-C: summarize')
+NotImplementedError: TODO A-C: summarize
+
+======================================================================
+ERROR: test_simple (test_student.MetricTests.test_simple)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File ".\test_student.py", line 6, in test_simple
+    x=s.summarize([10,20,30,40],2,1); self.assertEqual((x['success'],x['failures'],x['throughput_rps'],x['p95_ms']),(4,1,2,40))
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\student_metrics.py", line 6, in summarize
+    raise NotImplementedError('TODO A-C: summarize')
+NotImplementedError: TODO A-C: summarize
+
+======================================================================
+ERROR: test_sort (test_student.MetricTests.test_sort)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File ".\test_student.py", line 8, in test_sort
+    def test_sort(self): self.assertEqual(s.summarize([4,1,3,2],1,0)['p95_ms'],4)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\student_metrics.py", line 6, in summarize
+    raise NotImplementedError('TODO A-C: summarize')
+NotImplementedError: TODO A-C: summarize
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.008s
+
+FAILED (errors=9)

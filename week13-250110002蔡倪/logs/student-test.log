@@ -1,0 +1,14 @@
+test_20_nearest_rank (test_student.MetricTests.test_20_nearest_rank) ... ok
+test_reject_bad_failures (test_student.MetricTests.test_reject_bad_failures) ... ok
+test_reject_bool (test_student.MetricTests.test_reject_bool) ... ok
+test_reject_elapsed (test_student.MetricTests.test_reject_elapsed) ... ok
+test_reject_empty (test_student.MetricTests.test_reject_empty) ... ok
+test_reject_nan (test_student.MetricTests.test_reject_nan) ... ok
+test_reject_negative (test_student.MetricTests.test_reject_negative) ... ok
+test_simple (test_student.MetricTests.test_simple) ... ok
+test_sort (test_student.MetricTests.test_sort) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.002s
+
+OK
